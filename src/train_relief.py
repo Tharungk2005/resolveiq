@@ -69,7 +69,9 @@ def main():
     print(result["at_threshold"])
     result["best_params"] = {k.replace("model__", ""): v for k, v in search.best_params_.items()}
     result["cv_pr_auc"] = round(search.best_score_, 3)
-    joblib.dump({"model": model, "threshold": threshold}, MODELS / "relief.joblib", compress=3)
+    # XGBoost's own file format works on every system. A pickled XGBoost model from Linux fails on Windows.
+    model["model"].save_model(MODELS / "relief_xgboost.json")
+    joblib.dump({"prep": model["prep"], "threshold": threshold}, MODELS / "relief.joblib", compress=3)
     (REPORTS / "relief.json").write_text(json.dumps(result, indent=2))
 
     # Explain the model with SHAP on 2,000 test complaints

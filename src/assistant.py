@@ -6,6 +6,8 @@ import joblib
 import numpy as np
 import pandas as pd
 import shap
+from sklearn.pipeline import Pipeline
+from xgboost import XGBClassifier
 
 import db
 import llm
@@ -17,8 +19,11 @@ from features import make_features
 @lru_cache(maxsize=1)
 def models():
     category = joblib.load(MODELS / "category.joblib")
-    relief = joblib.load(MODELS / "relief.joblib")
-    return category, relief["model"], relief["threshold"], shap.TreeExplainer(relief["model"]["model"])
+    saved = joblib.load(MODELS / "relief.joblib")
+    xgb = XGBClassifier()
+    xgb.load_model(MODELS / "relief_xgboost.json")
+    relief = Pipeline([("prep", saved["prep"]), ("model", xgb)])
+    return category, relief, saved["threshold"], shap.TreeExplainer(xgb)
 
 
 def sort_complaint(text):
