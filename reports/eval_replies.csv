@@ -1,0 +1,93 @@
+complaint,covered,policy_found,has_fact,problems,reply
+"I paid for coffee and went below zero, now you took 35 dollars",True,True,True,,"Dear customer,  
+You paid for coffee and went below zero, which resulted in an overdraft fee of $35. According to policy [4], a maximum of 3 overdraft fees can be charged per day. We understand this is frustrating, and a staff member will review your case. If you have any further questions, please contact us within 5 business days. Sample Bank complaints team."
+"This is my first time going negative in years, can you take the charge off?",True,True,True,,"Dear customer,  
+We understand your concern. According to policy [1], the first overdraft fee in any 12-month period is refunded when you ask within 60 days. Since this is your first time going negative in years, we will review your case under this policy. Please contact us within 60 days to request the refund.  
+Sample Bank complaints team"
+Why do I pay 12 dollars every month just to have an account?,True,True,True,,"Dear customer,  
+The monthly maintenance fee of $12 is charged when the average balance falls below $1,500 and no salary of at least $500 is paid in a month. If you believe this applies to your account, please contact us within 60 days to request a refund [1]. Otherwise, the fee remains applicable.  
+Sample Bank complaints team"
+Your system posted my payment twice and that caused several charges,True,False,True,,"Dear customer,  
+We understand your concern. According to [4], a late payment fee of up to $30 is charged when the minimum payment is missed. However, if your payment was posted twice and caused several charges, this may fall under a different policy. For charges the customer did not make, the card is blocked immediately and a new card arrives within 5 business days [2]. Please contact a staff member for further assistance. Sample Bank complaints team."
+"You shut down my checking account and I still have 2,000 dollars in it",True,True,True,,"Dear customer,  
+We are sorry to hear about your checking account closure. According to policy [2], when the bank closes an account, the remaining balance is sent by check to the address on file within 15 business days. You can ask for a written reason for the closure. If you have any questions or need further assistance, a staff member will review your case. Sample Bank complaints team."
+My account is frozen and I cannot reach my salary,True,True,True,,"Dear customer,  
+Your account is currently locked for a security review [1]. A security review takes up to 10 business days. You must confirm your identity with a photo ID [1]. Salary and government payments are released first, within 2 business days [1]. Please contact a staff member to resolve this issue. Sample Bank complaints team"
+"I deposited a check for 8,000 last week and still cannot use the money",True,True,True,,"Dear customer,  
+You deposited a check for $8,000 last week. According to policy [1], checks up to $5,000 are available after 2 business days. Larger checks can be held for up to 7 business days. Since your check is over $5,000, it may be held until 7 business days from the deposit date. Please check the release date provided to you. If you have concerns, a staff member will review your case within 5 business days. Sample Bank complaints team."
+I opened an account for the 300 dollar welcome offer but never got it,True,True,True,,"Dear customer,  
+You opened an account for the $300 welcome offer, but the bonus was not paid within 30 days as required by [1]. Please contact a staff member to review your case. The bonus should have been issued within 30 days after you met the terms of the offer. If the branch employee provided incorrect information, the bonus will be paid as promised. Sample Bank complaints team."
+How long do I have to object to something on my card statement?,True,True,True,,"Dear customer,  
+You have 60 days from the statement date to object to a charge [1]. The investigation takes up to 90 days [2], and a temporary credit will be given within 10 business days [3]. If the charge was not made by you, you will not be charged [4]. A staff member will review your case. Sample Bank complaints team."
+Can I get the money back for now while you look into the disputed purchase?,True,True,True,,"Dear customer,  
+If you were tricked into sending money, a refund is not guaranteed [4]. However, the bank will investigate within 1 business day [4] and try to recall the money. If the transfer was not approved by you, it must be reported within 60 days of the statement [3]. The bank investigates within 10 business days [3] and refunds transfers that were not approved.  
+Sample Bank complaints team"
+I objected to a card purchase two months ago and still have no result,True,True,True,,"Dear customer,  
+We understand your concern. You disputed a card purchase two months ago, and we apologize for the delay. According to policy [3], a card dispute is decided within 90 days. Since your case has not been resolved yet, a staff member will review it within 5 business days. A temporary credit was provided within 10 business days as per policy [4]. Please contact us if you have further questions.  
+Sample Bank complaints team"
+There are purchases on my card that I never made,True,True,True,,"Dear customer,  
+We understand your concern. According to policy [1], if there are charges you did not make, the card will be blocked immediately and a new card will be sent within 5 business days. You will not be charged for these unauthorized transactions. Please contact us to report the issue, and our staff will review your case. Sample Bank complaints team."
+The online shop never sent the shoes I paid for with my card,True,True,True,,"Dear customer,  
+The online shop never sent the shoes you paid for with your card. According to policy [2], if the goods were not received or not as described, the bank will ask the merchant for proof. You must first try to resolve the issue with the merchant and then send the order, messages, and tracking details. The dispute can be filed within 60 days after the statement that shows the charge. A staff member will review your case. Sample Bank complaints team."
+I forgot to pay my card once and got a 30 dollar penalty,True,True,True,,"Dear customer,  
+We understand your concern. A late payment fee of up to $30 is charged when the minimum payment is missed [1]. If you paid on time in the 6 months before, one late fee per year may be waived [1]. Please review your statement to confirm the charge and contact us within 60 days to dispute it if needed [2]. A staff member will review your case.  
+Sample Bank complaints team"
+"I pay my whole card bill each month, why is there interest?",True,True,True,,"Dear customer,  
+We understand your concern. According to policy [1], interest is not charged on purchases when the full statement balance is paid by the due date. If you have paid the full balance each month by the due date, there should be no interest charges. Please confirm that you paid the full amount by the due date each month. If you believe there may be an error, a staff member will review your case within 5 business days. Sample Bank complaints team."
+I spent enough for the 500 dollar card bonus but no points came,True,True,False,,"Dear customer,  
+We are sorry to hear you haven’t received the 500 dollar card bonus. According to policy [2], the sign-up bonus is paid within 30 days after you meet the terms of the offer. If you believe the bank gave incorrect information about the offer, the bonus will be paid as promised. Please contact a staff member for further assistance. Sample Bank complaints team."
+You turned down my card application and did not say why,True,True,True,,"Dear customer,  
+We are sorry to hear that your card application was declined. According to policy [1], the bank will provide the main reasons for declining your card within 30 days. If you would like a second review with new information, please let us know.  
+Sample Bank complaints team"
+"Somebody got into my account and wired out 1,500 dollars",True,True,True,,"Dear customer,  
+We are sorry to hear about the unauthorized transfer from your account. According to policy [4], if the transfer was not approved by you, it must be reported within 60 days of the statement. The bank will investigate within 10 business days and refund any transfers that were not approved. Please provide the details of the transaction so our staff can review the case. Sample Bank complaints team."
+A fake seller on the internet made me pay by Zelle,True,True,True,,"Dear customer,  
+We are sorry to hear about your experience. According to policy [1], if you were tricked into sending money due to a scam, a refund is not guaranteed. However, the bank will try to recall the money within 1 business day and open a scam case. If you sent money to someone who pretended to be this bank, the payment may be refunded. Please provide details about the transaction so a staff member can review your case. Sample Bank complaints team."
+I typed one wrong digit and my transfer went to a stranger,True,True,True,,"Dear customer,  
+You sent money to the wrong person by typing a wrong digit. According to policy [1], the bank contacts the receiving bank within 1 business day. The money can be returned only if the receiver agrees. You should report this within 60 days of the statement. The bank will investigate within 10 business days and refund the transfer if it was not approved. Sample Bank complaints team."
+The wire to my family abroad has been on the way for two weeks,True,True,True,names no policy,"Dear customer,  
+We are sorry to hear that your wire transfer to your family abroad has been delayed. Domestic transfers typically arrive within 1 business day, while international ones take up to 5 business days. Since this transfer has been on the way for two weeks, it may be an international transfer that is taking longer than expected. If the delay was caused by Sample Bank, the transfer fee will be refunded. Please contact us if you have any further questions.  
+Sample Bank complaints team"
+I sent my house payment on the 1st but you marked it late,True,True,True,,"Dear customer,  
+We apologize for the inconvenience. According to policy [1], a payment sent on time but recorded late is corrected within 7 business days. The late fee will be removed, and credit bureaus will be informed. Please wait while we resolve this issue. Our staff member will review your case and ensure the correction is made promptly. Sample Bank complaints team"
+I lost my job and cannot pay for my house this month,True,True,True,,"Dear customer,  
+We understand that you are experiencing financial difficulties and cannot pay for your house this month. Under policy [1], a customer with money problems can ask for a payment plan or a loan change. The bank will review your application within 30 days and may offer alternatives to avoid foreclosure. Please contact us to discuss your situation further. Sample Bank complaints team"
+My house payment went up because of property tax,True,True,True,,"Dear customer,  
+We understand your concern about the increase in your house payment due to property tax. According to policy [2], the escrow account for tax and insurance is checked once a year. If there is a shortage, it can be paid over 12 months without interest. Please contact us within 30 days to clarify any details about the property tax adjustment. A staff member will review your case.  
+Sample Bank complaints team"
+My home loan was sold and the new company says I missed a payment,True,True,True,,"Dear customer,  
+We are sorry to hear about your mortgage issue. According to policy [1], your loan was moved to another company at least 15 days before the move. Payments sent to the old company in the first 60 days are not treated as late. Please contact the new company and confirm if they have received your payment. If you believe there was a mistake, a staff member will review your case within 7 business days [2]. Sample Bank complaints team."
+I paid off my truck last month but the title has not come,True,True,True,,"Dear customer,  
+We understand your concern. According to policy [1], a payoff letter is sent within 5 business days after the last payment, and the vehicle title is released within 15 business days after the last payment. Please wait for the title to be released as per this timeline. If you have not received it within 15 business days, please contact us for further assistance. Sample Bank complaints team."
+They towed my car away without telling me,True,True,True,,"Dear customer,  
+We are sorry to hear about the towed vehicle. According to policy [2], a vehicle is not repossessed before the payment is 60 days late and two written notices were sent. If your vehicle was towed without proper notice, you should contact us within 15 days to resolve the issue. A staff member will review your case.  
+Sample Bank complaints team"
+I cannot afford my college loan payments on my income,True,True,True,,"Dear customer,  
+We understand that you are having difficulty affording your college loan payments based on your income. Under policy [1], a student loan customer can request lower payments based on income. Your request will be reviewed within 30 days. No late fees will be charged while this case is under review. Please provide your income details so we can process your request. Sample Bank complaints team."
+Someone used my name to take out a loan,True,True,True,,"Dear customer,  
+We are sorry to hear about the issue. According to policy [1], if a loan was opened with a stolen identity, the loan is removed within 30 days after it is confirmed. Please provide an identity theft report so we can initiate the process. Collection stops at once. A staff member will review your case.  
+Sample Bank complaints team"
+Show me papers that I really owe this money,True,True,True,,"Dear customer,  
+You can request written proof of your debt within 30 days of the first letter [1]. Once we receive the proof, all collection activities will stop until we verify the details. Please send the requested documentation to our customer service team. A staff member will review your case and confirm the next steps. Sample Bank complaints team."
+They want money for a bill I settled two years ago,True,False,False,,"Dear customer,  
+We understand your concern. According to policy [1], if a payment was recorded late but was actually made on time, the error is corrected within 7 business days. The late fee is removed, and credit bureaus are informed. Please provide the payment details so we can review your case. A staff member will investigate and resolve this within 7 business days. Sample Bank complaints team."
+"The collector phones me at 6 in the morning, ten times a week",True,True,True,,"Dear customer,  
+We are aware that the collector contacted you at 6 in the morning, which is outside the allowed time frame of 8 am to 9 pm [1]. Under policy [1], collectors may call only between 8 am and 9 pm. You may also request written proof of your debt within 30 days of the first letter [3], which would pause all collection activities until the proof is provided.  
+A staff member will review your case within 5 business days [4].  
+Sample Bank complaints team"
+I complained a month ago and nobody has replied,True,True,False,,"Dear customer,  
+We apologize for the delay in responding to your complaint. According to policy [1], we aim to provide a first reply within 5 business days. We understand this has not been met, and we are reviewing your case. If you have further concerns, you may request a review by the senior complaints team within 60 days, as outlined in policy [2].  
+Please note that we will not promise a refund until a staff member has approved it, in line with policy [3].  
+Sample Bank complaints team"
+"I do not accept your answer, who else can look at this?",True,True,True,,"Dear customer,  
+We understand your concern. If you do not agree with our response, you can request a review by the senior complaints team within 60 days [1]. Our team will investigate your case and get back to you within 5 business days [4]. Please provide any additional details you think are relevant. Sample Bank complaints team"
+The ATM in my street swallowed my umbrella when the door closed on it.,False,True,True,,"Dear customer,  
+The ATM swallowing your umbrella is not covered by any of the policies. A specialist will answer within 5 business days. Sample Bank complaints team."
+Your mobile app shows all texts in the wrong language since the update.,False,True,False,,"Dear customer,  
+We are sorry to hear that your mobile app is displaying texts in the wrong language since the update. According to our complaint handling policy, we will respond within 5 business days and provide a final answer within 15 business days [1]. Please contact our support team with details of the issue, including any error messages or screenshots. A staff member will review your case and ensure we resolve it promptly. Sample Bank complaints team"
+The branch near me has no wheelchair ramp and I cannot get in.,False,True,True,,"Dear customer,  
+Thank you for your feedback. Sample Bank is committed to providing accessible services to all customers. Regarding your concern about the wheelchair ramp at the branch near you, this issue falls under our accessibility policies. If you need assistance with accessibility concerns, a specialist will review your case within 5 business days. Please contact us if you require further information or support.  
+
+Sample Bank complaints team"
+I want to rent a safe deposit box but nobody can tell me the sizes.,False,True,True,,"Dear customer,  
+We apologize for the inconvenience. Regarding your request to rent a safe deposit box, we currently do not offer this service. For information on available sizes, please contact our customer service team directly. If you have any other questions related to bank accounts, a specialist will answer within 5 business days. Sample Bank complaints team."

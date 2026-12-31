@@ -1,0 +1,7 @@
+{
+  "llm": "qwen3-4b",
+  "tasks": 10,
+  "right_tool": 0.9,
+  "right_answer": 0.9,
+  "still_waiting": true
+}

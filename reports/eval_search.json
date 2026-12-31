@@ -1,0 +1,23 @@
+{
+  "questions": 34,
+  "keywords (BM25)": {
+    "hit_at_1": 0.26,
+    "hit_at_4": 0.65,
+    "mrr": 0.46
+  },
+  "MiniLM": {
+    "hit_at_1": 0.56,
+    "hit_at_4": 0.82,
+    "mrr": 0.7
+  },
+  "BGE small": {
+    "hit_at_1": 0.74,
+    "hit_at_4": 0.94,
+    "mrr": 0.83
+  },
+  "BGE + BM25": {
+    "hit_at_1": 0.59,
+    "hit_at_4": 0.74,
+    "mrr": 0.7
+  }
+}

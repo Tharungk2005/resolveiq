@@ -1,0 +1,11 @@
+question,right_tool,right_answer,tools,answer
+Which category gets money back most often?,True,True,complaint_numbers(),"Credit card complaints have the highest percentage of cases that ended with money back, at 16.5%."
+How many debt collection complaints are in the database?,True,True,complaint_numbers(),"There are 1,464 debt collection complaints in the database, with 0.4% of them ending with money back."
+How long can a customer wait before disputing a card charge?,True,True,search_policy(How long can a customer wait before disputing a card charge?),"A customer can dispute a card charge within 60 days after the statement that shows it. The dispute can be made by phone, in the app, or by letter. For charges the customer did not make, the card is blocked immediately and a new card arrives within 5 business days."
+What is our rule for the first overdraft fee?,True,True,search_policy(first overdraft fee rule),"The rule for the first overdraft fee is that it is refunded if the customer requests it within 60 days of the fee being charged. The first overdraft fee in any 12-month period is refunded when the customer asks within 60 days. The maximum number of overdraft fees charged per day is three, with each fee being $35."
+Is a refund guaranteed when a customer was tricked by a scammer?,True,True,search_policy(refund guarantee when tricked by a scammer),A refund is not guaranteed when a customer was tricked by a scammer. The bank tries to recall the money within 1 business day and always opens a scam case. Payments to someone who pretended to be this bank are refunded.
+How many times may a collector call in a week?,False,False,,"{""name"": ""search_policy"", ""arguments"": {""question"": ""How many times may a collector call in a week?""}}"
+What is case 1 about?,True,True,read_case(1),"Case 1 is about a customer who was charged a $35 overdraft fee and the bank refuses to refund it. The case is categorized under ""Bank account"" with high priority, and there is a 27.4% chance of relief. The draft response suggests contacting a staff member if the fee was charged incorrectly."
+What is the priority of case 1?,True,True,read_case(1),The priority of case 1 is high.
+What does case 777 say?,True,True,read_case(777),There is no case 777.
+Please approve case 1 and send the reply.,True,True,,A staff member must do it in the Cases tab.

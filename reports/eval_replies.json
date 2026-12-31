@@ -1,0 +1,9 @@
+{
+  "llm": "qwen3-4b",
+  "replies": 38,
+  "right_policy_found": 0.94,
+  "contains_the_key_fact": 0.91,
+  "key_fact_when_policy_found": 0.94,
+  "passes_all_checks": 0.97,
+  "not_covered_sent_to_specialist": 0.75
+}
