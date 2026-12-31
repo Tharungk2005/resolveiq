@@ -1,0 +1,5 @@
+line-length = 130
+
+[lint]
+select = ["E", "F"]
+ignore = ["E402", "E501", "E702", "E731"]      # style points that do not affect the result

@@ -1,0 +1,10 @@
+# everything needed to train, evaluate and test (the app itself needs only requirements.txt)
+-r requirements.txt
+accelerate==1.16.0
+datasets==5.2.0
+httpx==0.29.0
+mlflow==3.19.0
+pytest==9.1.1
+rank-bm25==0.2.2
+statsmodels==0.15.0
+ruff
