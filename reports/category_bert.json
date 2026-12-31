@@ -1,0 +1,6 @@
+{
+  "accuracy": 0.794,
+  "f1_macro": 0.756,
+  "train_minutes": 59.3,
+  "ms_per_complaint": 62.3
+}

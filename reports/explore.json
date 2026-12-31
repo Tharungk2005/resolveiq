@@ -1,0 +1,15 @@
+{
+  "rows": 49511,
+  "relief_rate": 0.0769,
+  "relief_if_amount": 0.121,
+  "relief_if_no_amount": 0.047,
+  "chi2_p": 6.390598365757355e-202,
+  "higher_in_categories": 8,
+  "median_words_relief": 198.0,
+  "median_words_no_relief": 153.0,
+  "mannwhitney_p": 8.074289774388597e-70,
+  "words_25_75": [
+    81.0,
+    273.0
+  ]
+}

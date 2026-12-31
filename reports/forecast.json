@@ -1,0 +1,29 @@
+{
+  "best": "sarima",
+  "next_month": "2026-08",
+  "forecast": 56407,
+  "low": 47082,
+  "high": 65732,
+  "scores": {
+    "naive": {
+      "mae": 3902,
+      "mape": 6.9
+    },
+    "seasonal_naive": {
+      "mae": 14811,
+      "mape": 27.1
+    },
+    "moving_average": {
+      "mae": 3744,
+      "mape": 6.7
+    },
+    "holt_winters": {
+      "mae": 3201,
+      "mape": 6.0
+    },
+    "sarima": {
+      "mae": 3113,
+      "mape": 5.8
+    }
+  }
+}

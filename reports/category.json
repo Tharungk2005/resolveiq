@@ -1,0 +1,15 @@
+{
+  "C": 1,
+  "baseline": {
+    "accuracy": 0.288,
+    "f1_macro": 0.056
+  },
+  "tfidf_8k": {
+    "accuracy": 0.816,
+    "f1_macro": 0.793
+  },
+  "tfidf_all": {
+    "accuracy": 0.835,
+    "f1_macro": 0.821
+  }
+}
