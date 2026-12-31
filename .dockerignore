@@ -1,0 +1,9 @@
+.git
+.venv
+.env
+__pycache__
+data/raw
+data/complaints.csv
+models/bert_runs
+mlruns
+*.db

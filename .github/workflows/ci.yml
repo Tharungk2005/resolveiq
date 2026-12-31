@@ -1,0 +1,35 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements-train.txt
+      - name: Check style
+        run: ruff check .
+      - name: Run tests
+        run: pytest -q
+
+  docker:
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: Build the image and check that the API starts
+        run: |
+          docker build -t resolveiq .
+          docker run -d -p 8000:8000 --name api resolveiq
+          for i in $(seq 1 30); do curl -sf http://localhost:8000/health && exit 0; sleep 3; done
+          docker logs api; exit 1
